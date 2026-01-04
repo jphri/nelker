@@ -1,0 +1,8 @@
+-O2
+-m32
+-mno-red-zone
+-fno-exceptions
+-ffreestanding
+-no-pie
+-nostdlib
+-c
