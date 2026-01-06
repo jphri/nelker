@@ -18,6 +18,9 @@ init_console()
 	__outb(0x3D4, 0x0B);
 	__outb(0x3D5, (__inb(0x3D5) & 0xE0) | 15);
 
+	for(uint16_t *i = (uint16_t*)0xB8000; i < (uint16_t*)(0xB8000 + 80 * 25); i++)
+		*i = 0x0F00;
+
 	move_cursor(0, 0);
 }
 
